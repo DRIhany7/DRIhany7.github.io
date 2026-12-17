@@ -1,9 +1,8 @@
-# Portfolio & Biodata — Adrian Case Ramadhany
+# Website Dryann — Adrian Case Ramadhany
 
-Website biodata & portofolio interaktif responsif (HP & Desktop) siap hosting di **GitHub Pages**.
+Website personal interaktif 3D yang dioptimalkan penuh (60fps, bebas lag & glitch) dengan Liquid Glass UI, 3D Physics Lanyard Nametag, Intro GSAP Timeline Smooth + Transisi Stinger Horizontal Multi-Layer, Floating Folder Portofolio, Lenis Smooth Scroll, GSAP + ScrollTrigger, dan Motion.
 
-## Cara Online-kan di GitHub Pages (Gratis)
-1. Buat repository baru di GitHub dengan nama: `DRIhany7.github.io` (atur ke **Public**).
-2. Upload file `index.html` dari folder ini ke repository tersebut, lalu klik **Commit changes**.
-3. Buka tab **Settings** -> **Pages** -> pada *Build and deployment* pilih **Deploy from a branch**, branch **main**, folder **/(root)**, lalu klik **Save**.
-4. Tunggu 1-2 menit, lalu buka `https://DRIhany7.github.io`.
+## Cara Upload ke GitHub Pages (`DRIhany7.github.io`)
+1. Ekstrak file `index.html` dari arsip ini.
+2. Upload `index.html` ke root repository `DRIhany7.github.io`.
+3. Tunggu 1–2 menit lalu buka `https://DRIhany7.github.io`.
